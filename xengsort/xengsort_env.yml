@@ -3,4 +3,4 @@ channels:
 - bioconda
 
 dependencies:
-- xengsort=2.0.8
+- xengsort=2.0.9
